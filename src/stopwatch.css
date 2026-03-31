@@ -1,0 +1,49 @@
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial;
+}
+
+.clock {
+  width: 200px;
+  height: 200px;
+  border: 8px solid #333;
+  border-radius: 50%;
+  margin: 20px auto;
+  position: relative;
+  background: #f9f9f9;
+}
+
+.hand {
+  width: 2px;
+  height: 80px;
+  background: red;
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform-origin: bottom;
+}
+
+.center-dot {
+  width: 10px;
+  height: 10px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 95px;
+  left: 95px;
+}
+
+.time {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
